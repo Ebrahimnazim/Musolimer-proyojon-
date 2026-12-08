@@ -1,0 +1,8 @@
+{
+  "appId": "com.muslimerproyojon.app",
+  "appName": "মুসলিমের প্রয়োজন",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

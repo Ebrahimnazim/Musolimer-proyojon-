@@ -1,0 +1,16 @@
+{
+  "name": "muslimer-proyojon",
+  "version": "1.0.0",
+  "description": "মুসলিমের প্রয়োজন — নামাজের সময়সূচি, তাসবীহ্ ও দৈনন্দিন ইসলামিক অ্যাপ",
+  "scripts": {
+    "build": "echo 'Static www ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.0.0"
+  }
+}

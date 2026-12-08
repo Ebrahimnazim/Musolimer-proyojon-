@@ -1,0 +1,16 @@
+{
+  "name": "মুসলিমের প্রয়োজন",
+  "short_name": "মুসলিমের প্রয়োজন",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#071318",
+  "theme_color": "#071318",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
